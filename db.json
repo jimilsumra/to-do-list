@@ -1,0 +1,24 @@
+{
+    "aboutUs": {
+        "id": 1,
+        "title": "Abou Us",
+        "description": "This is about us page."
+    },
+    "services": [
+        {
+            "id": 1,
+            "title": "Service One",
+            "description": "This is service One. Welcome to service one."
+        },
+        {
+               "id": 1,
+            "title": "Service Two",
+            "description": "This is service Two. Welcome to service Two."
+        }
+    ],
+    "contactUs": {
+        "id": 1,
+        "title": "Contact Us",
+        "description": "This is description of Contact us page."
+    }
+}
